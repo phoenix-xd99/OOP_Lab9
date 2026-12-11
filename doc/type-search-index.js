@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"edu.java.lab2","l":"EmptyFieldException"},{"p":"edu.java.lab2","l":"FileLoader"},{"p":"edu.java.lab2","l":"FileSaver"},{"p":"edu.java.lab2","l":"InvalidPriceException"},{"p":"edu.java.lab2","l":"SkateApp"},{"p":"edu.java.lab2","l":"SkateAppTest"}];updateSearchResults();
